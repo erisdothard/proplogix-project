@@ -1,0 +1,16 @@
+{
+  "case_id": "miami_dade_001",
+  "input": {
+    "address": "111 NW 1st St, Miami, FL 33128",
+    "county_code": "miami_dade_fl"
+  },
+  "expected": {
+    "owner": "MIAMI-DADE COUNTY",
+    "property_address": "111 NW 1ST ST",
+    "parcel_id_pattern": "^\\d{2}-\\d{4}-\\d{3}-\\d{4}$",
+    "assessed_value_min": 1000000,
+    "assessed_value_max": 1000000000,
+    "legal_description_keywords": ["MIAMI"]
+  },
+  "notes": "Stephen P. Clark Government Center. Miami-Dade County government building."
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "proplogix-extraction-pipeline": {
+      "command": "python",
+      "args": ["-m", "proplogix.mcp_server.server"],
+      "cwd": "REPLACE_WITH_ABSOLUTE_PATH_TO_THIS_REPO",
+      "env": {
+        "ANTHROPIC_API_KEY": "REPLACE_WITH_YOUR_KEY",
+        "DATABASE_URL": "sqlite+aiosqlite:///./traces.db",
+        "LOG_LEVEL": "INFO"
+      }
+    }
+  }
+}

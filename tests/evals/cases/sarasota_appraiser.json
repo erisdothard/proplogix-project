@@ -1,0 +1,16 @@
+{
+  "case_id": "sarasota_003",
+  "input": {
+    "address": "2001 Adams Ln, Sarasota, FL 34237",
+    "county_code": "sarasota_fl"
+  },
+  "expected": {
+    "owner": "SARASOTA COUNTY",
+    "property_address": "2001 ADAMS",
+    "parcel_id_pattern": "^\\d{10}$",
+    "assessed_value_min": 100000,
+    "assessed_value_max": 50000000,
+    "legal_description_keywords": ["SARASOTA"]
+  },
+  "notes": "Sarasota County Property Appraiser office. Parcel ID uses regex since exact ID may vary."
+}

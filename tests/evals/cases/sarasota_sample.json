@@ -1,0 +1,16 @@
+{
+  "case_id": "sarasota_001",
+  "input": {
+    "address": "1660 Ringling Blvd, Sarasota, FL 34236",
+    "county_code": "sarasota_fl"
+  },
+  "expected": {
+    "owner": "SARASOTA COUNTY",
+    "property_address": "1660 RINGLING BLVD",
+    "parcel_id": "2027120020",
+    "assessed_value_min": 100000,
+    "assessed_value_max": 50000000,
+    "legal_description_keywords": ["RINGLING", "SARASOTA"]
+  },
+  "notes": "Public Sarasota government building. Exact owner and parcel may vary; verify against current data before using as ground truth."
+}

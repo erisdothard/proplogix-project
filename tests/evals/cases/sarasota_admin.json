@@ -1,0 +1,16 @@
+{
+  "case_id": "sarasota_002",
+  "input": {
+    "address": "2200 Ringling Blvd, Sarasota, FL 34237",
+    "county_code": "sarasota_fl"
+  },
+  "expected": {
+    "owner": "SARASOTA COUNTY",
+    "property_address": "2200 RINGLING BLVD",
+    "parcel_id": "2029060029",
+    "assessed_value_min": 500000,
+    "assessed_value_max": 100000000,
+    "legal_description_keywords": ["SARASOTA"]
+  },
+  "notes": "Sarasota County Administration Center. Built 1976, ~92,585 sqft. Stable government ownership."
+}
